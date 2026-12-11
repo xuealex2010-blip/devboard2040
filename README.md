@@ -1,7 +1,8 @@
 
 # A custom devboard based on the RP2040
 This is my very own design of a devboard, it is very similar to the Rasberry Pi Pico, I created it to learn more about microcontrollers, it is also my first design with a microcontroller.
-<img width="1506" height="1562" alt="Screenshot_20261102_195927" src="https://github.com/user-attachments/assets/48447792-a7a7-4889-a603-0f6dbd262bec" />
+<img width="1803" height="1591" alt="Screenshot_20261211_183804" src="https://github.com/user-attachments/assets/29dc4305-fed0-40e0-9949-5d2add70fecc" />
+
 
 ## Overview
 This devboard uses an RP2040, it exposes 28 total GPIO pins.
