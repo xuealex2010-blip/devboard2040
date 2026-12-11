@@ -13,6 +13,15 @@ It uses a USB-C connector instead off the Micro USB connector on the official on
 
 The external pins are also labeled, so that you don't always need to reference a pinout when working on projects.
 
+### Key Features
+- **RP2040** powered devboard
+- **Standard Pi Pico** size
+- **Red Power** LED
+- **Controlable Green** test LED
+- **Modern USB-C** connector
+- **USB-C to C** connection, no USB-A needed
+- **100% Labeled** Pinout directly on the board
+
 Details with the source files can be previewed with KiCanvas: 
 
 [https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2Fxuealex2010-blip%2Fdevboard2040%2Ftree%2Fmain%2FPCB](url)
