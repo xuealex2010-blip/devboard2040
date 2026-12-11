@@ -16,6 +16,11 @@ Details with the source files can be previewed with KiCanvas:
 
 [https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2Fxuealex2010-blip%2Fdevboard2040%2Ftree%2Fmain%2FPCB](url)
 
+| Top Copper Layer | Bottom Copper |
+|:-----------------|:--------------|
+|<img width="1370" height="603" alt="Screenshot_20261211_183141" src="https://github.com/user-attachments/assets/017303b5-13ad-4bfc-81ea-244a369a876a" /> | <img width="1370" height="603" alt="Screenshot_20261211_183152" src="https://github.com/user-attachments/assets/1cd245f5-6fbb-4710-91c1-c7955637136d" />
+|
+
 
 <img width="1024" height="726" alt="1794408269729-741374ca-f85f-4f71-a0f6-448f25303ec1_1" src="https://github.com/user-attachments/assets/7b550711-7ff8-4905-9094-b674def1bfb9" />
 
