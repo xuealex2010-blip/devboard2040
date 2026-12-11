@@ -27,7 +27,7 @@ Details with the source files can be previewed with KiCanvas:
 [https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2Fxuealex2010-blip%2Fdevboard2040%2Ftree%2Fmain%2FPCB](url)
 
 | Top Copper Layer | Bottom Copper |
-|:-----------------|:--------------|
+|:-|:-|
 |<img width="1370" height="603" alt="Screenshot_20261211_183141" src="https://github.com/user-attachments/assets/017303b5-13ad-4bfc-81ea-244a369a876a" /> | <img width="1370" height="603" alt="Screenshot_20261211_183152" src="https://github.com/user-attachments/assets/1cd245f5-6fbb-4710-91c1-c7955637136d" />|
 | Front PCB | Back PCB |
 | <img width="1272" height="1614" alt="Screenshot_20261211_183538" src="https://github.com/user-attachments/assets/d9af4b5e-1ddd-4875-bcdb-0cfc0b25dd36" />|<img width="1272" height="1614" alt="Screenshot_20261211_183607" src="https://github.com/user-attachments/assets/50c24b7d-3d89-4a69-97d7-8bbd33d89745" />|
